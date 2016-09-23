@@ -1,5 +1,8 @@
 Welcome to the Laravel Selenium Change Log!
 
+## v0.2.7
+Added support for linux.
+
 ## v0.2.6
 `click` method alters to look for any content inside button or HTML tag.
 
