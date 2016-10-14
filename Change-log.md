@@ -1,4 +1,4 @@
-Welcome to the Laravel Selenium Change Log!
+## Welcome to the Laravel Selenium Change Log!
 
 ## v0.2.8
 Create a dummy test file command available.
