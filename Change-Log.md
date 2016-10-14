@@ -1,7 +1,12 @@
 ## Welcome to the Laravel Selenium Change Log!
 
+## v1.0.0
+1. Added support for selenium server option checkout [selenium option wiki](https://github.com/Modelizer/Selenium/wiki/Selenium-Options).
+2. Configured with travis and saucelabs.
+
 ## v0.2.8
-Create a dummy test file command available.
+1. Create a dummy test file command available.
+2. Parameters switch `submitForm` now parameters will be `$selector` and second `$inputs`.
 
 ## v0.2.7
 Added support for Linux(64 bit).
