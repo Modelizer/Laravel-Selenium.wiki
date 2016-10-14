@@ -1,7 +1,10 @@
 Welcome to the Laravel Selenium Change Log!
 
+## v0.2.8
+Create a dummy test file command available.
+
 ## v0.2.7
-Added support for Linux only for 64 bit.
+Added support for Linux(64 bit).
 
 ## v0.2.6
 `click` method alters to look for any content inside button or HTML tag.
