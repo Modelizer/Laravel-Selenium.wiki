@@ -1,5 +1,12 @@
 ## Welcome to the Laravel Selenium Change Log!
 
+## v1.2.0
+1. Bug fixed of `select` API and made interchange parameters.
+
+## v1.1.0
+1. Added firefox support.
+2. Added `select` and `dontSee` API.
+
 ## v1.0.0
 1. Added support for selenium server option checkout [selenium option wiki](https://github.com/Modelizer/Selenium/wiki/Selenium-Options).
 2. Configured with travis and saucelabs.
