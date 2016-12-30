@@ -1,5 +1,8 @@
 ## Welcome to the Laravel Selenium Change Log!
 
+## v1.2.1
+1. Incorrect reference of method in auth fixed.
+
 ## v1.2.0
 1. Bug fixed of `select` API and made interchange parameters.
 
