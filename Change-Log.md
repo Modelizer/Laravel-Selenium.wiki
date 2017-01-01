@@ -1,5 +1,9 @@
 ## Welcome to the Laravel Selenium Change Log!
 
+## v1.2.2
+1. Added Middleware to switching to a different database when testing.
+2. Clearing cache before booting a browser.
+
 ## v1.2.1
 1. Incorrect reference of method in auth fixed.
 
