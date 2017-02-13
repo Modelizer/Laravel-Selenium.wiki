@@ -59,7 +59,7 @@ $this->visit('/page')
 
 To negate the assertion, you may use `notSeePageIs`.
 
-#### `type($text, $selector)` or `fill($text, $selector)`
+#### `type($text, $selector)` or `fill($text, $selector)` (upcoming release)
 
 If you need to type something into an input field, one option is to use the `type` method, like so:
 
@@ -105,7 +105,7 @@ The following HTML would satisfy the example above:
 </form>
 ```
 
-#### `attachFile($fileInputName, $absolutePath`)
+#### `attachFile($fileInputName, $absolutePath`) (upcoming release)
 
 Imagine that, as part of filling out a form, you need to attach a file. Easy enough!
 
