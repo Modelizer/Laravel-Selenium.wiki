@@ -1,5 +1,7 @@
 ## Welcome to the Laravel Selenium Change Log!
 
+## After v2.0 release all the changes and bug fixes are been push to release board https://github.com/Modelizer/Laravel-Selenium/releases
+
 ## v1.2.2
 1. Added Middleware to switching to a different database when testing.
 2. Clearing cache before booting a browser.
